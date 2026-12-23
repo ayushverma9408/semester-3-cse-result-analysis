@@ -24,5 +24,3 @@ A reproducible, cohort-wide analysis of the official provisional B.Tech CSE Thir
 NIT Silchar, *Provisional UG Third Semester Result, 2026–2027*, CSE department, generated 22 December 2026.  
 [Official PDF](https://www.nits.ac.in/storage/files/provisional-result-third-semester-btech-computer-science-engineering.pdf)
 
-## Important caveat
-The PDF is explicitly **provisional**. Serial 114 (25CS10117) has blank SGPA/CGPA fields, and one grade cell is printed as `--`; these have not been guessed or imputed. Some students also have additional/backlog subjects and elective course-code variants. See the report for details.
