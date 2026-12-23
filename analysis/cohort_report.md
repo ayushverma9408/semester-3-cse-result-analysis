@@ -91,7 +91,7 @@
 
 ## Subject-wise grade counts
 
-Counts use the subject code printed in each student's row. Elective alternatives are shown separately; low-frequency additional/backlog courses are retained in the downloadable grade data but omitted from this compact table.
+Counts use the subject code printed in each student's row. Elective alternatives are shown separately; low-frequency additional/backlog courses are included in `data/subject_grade_counts.csv` but omitted from this compact table.
 
 | Subject code | Entries | Grade counts |
 |---|---:|---|
@@ -119,5 +119,4 @@ Counts use the subject code printed in each student's row. Elective alternatives
 ## Data files
 
 - `data/students.csv` — all 165 cohort entries, published SGPA/CGPA, and ranks where available.
-- `data/subject_grades.csv` — one row per student, with semicolon-separated `subject_code=grade` pairs, preserving all 1,661 listed subject-grade cells.
 - `data/subject_grade_counts.csv` — subject-wise grade-frequency table.
