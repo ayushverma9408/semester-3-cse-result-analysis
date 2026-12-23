@@ -130,11 +130,9 @@ Counts use the subject code printed in each student's row; electives and backlog
 
 - `data/students.csv` — all 165 cohort entries, SGPA/CGPA, competition ranks, source page.
 - `data/subject_grade_counts.csv` — subject-wise grade-frequency table.
-- `data/sgpa_cgpa_graph_data.csv` — graph points for line charts.
+- `data/sgpa_cgpa_graph_data.csv` — selected reference points; the complete 165-student series is in `data/students.csv`.
 - `data/statistics_graph_data.csv` and `data/summary_statistics.json` — chart/statistics source data.
-- `data/sgpa_rankings.csv`, `data/cgpa_rankings.csv` — complete rankings.
-- `data/overall_grade_frequency.csv` — overall grade frequencies.
-- `graphs/*.svg` — rendered graphs.
+- `graphs/*.svg` — full-cohort SGPA/CGPA line graphs and SGPA/CGPA band-distribution graph.
 
 ## Source
 
