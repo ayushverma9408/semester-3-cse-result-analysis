@@ -18,7 +18,6 @@ A reproducible, cohort-wide analysis of the official provisional B.Tech CSE Thir
 ## Repository contents
 - `analysis/cohort_report.md` — full cohort summary, top/bottom lists, grade distributions, methodology, and data caveats.
 - `data/students.csv` — all 165 entries with SGPA, CGPA, and competition ranks where published.
-- `data/subject_grades.csv` — each student's subject-grade pairs, retaining course-code variations and extra/backlog courses.
 - `data/subject_grade_counts.csv` — subject-wise grade counts.
 
 ## Source
