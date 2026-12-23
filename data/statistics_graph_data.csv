@@ -1,0 +1,15 @@
+metric,SGPA,CGPA
+count,165,165
+mean,7.7708,7.6718
+median,7.84,7.79
+population_standard_deviation,1.2023,1.1054
+minimum,3.56,3.59
+maximum,9.94,9.74
+p25,7.30,7.13
+p75,8.62,8.36
+band_9_to_10,23,15
+band_8_to_8_99,48,55
+band_7_to_7_99,65,63
+band_6_to_6_99,15,17
+band_5_to_5_99,8,11
+band_below_5,6,4
