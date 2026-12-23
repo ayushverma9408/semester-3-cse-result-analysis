@@ -25,10 +25,8 @@ A reproducible, cohort-wide analysis of the **updated** provisional B.Tech CSE T
 - `analysis/cohort_report.md` — complete cohort statistics, top/bottom lists, subject-wise grade counts, graphs, and methodology.
 - `data/students.csv` — all 165 students with SGPA, CGPA, competition ranks, and source page.
 - `data/subject_grade_counts.csv` — subject-wise grade frequencies.
-- `data/sgpa_cgpa_graph_data.csv` — line-chart data points.
+- `data/sgpa_cgpa_graph_data.csv` — selected reference points; the complete 165-student series is in `data/students.csv`.
 - `data/statistics_graph_data.csv`, `data/summary_statistics.json` — statistics data for charts.
-- `data/sgpa_rankings.csv`, `data/cgpa_rankings.csv` — complete rankings.
-- `data/overall_grade_frequency.csv` — overall grade frequency counts.
 
 ## Official source
 [Updated NIT Silchar CSE Semester 3 provisional result (23 Dec 2026)](https://www.nits.ac.in/storage/files/updated-provisional-result-third-semester-btech-computer-science-engineering-2026-2027-2.pdf)
